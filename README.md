@@ -2,7 +2,7 @@
 
 A work-in-progress tool for showing how often King County Metro (and later Sound Transit and other Puget Sound agencies) routes run at different times of day. It uses the public GTFS schedule feed. The end goal is an interactive map dashboard where you can filter routes by frequency, such as "every route running every 15 minutes or better on weekday evenings."
 
-> **Status:** early development. The ETL and frequency calculations work inside Jupyter notebooks. The mapping is a prototype and the Streamlit dashboard is a stub. See [Roadmap](#roadmap).
+> **Status:** early development. The ETL and frequency calculations work inside Jupyter notebooks. The mapping is a prototype and the Streamlit dashboard has its first page, a route headway map. See [Roadmap](#roadmap).
 
 ## What it does today
 
@@ -15,10 +15,13 @@ A work-in-progress tool for showing how often King County Metro (and later Sound
 ## Repository layout
 
 ```
+├── streamlit_app.py          # Dashboard: route headway map page
+├── dashboard/data.py         # Loads frequency CSVs and route shapes for the app
+├── requirements.txt          # Packages the dashboard needs
 ├── Notebooks/
 │   ├── kcmetro_etl.ipynb     # Download, clean, merge GTFS; compute frequencies
 │   ├── mapping.ipynb         # Build GeoJSON from shapes; Folium maps
-│   └── streamlit_test.py     # Dashboard placeholder
+│   └── streamlit_test.py     # Old dashboard placeholder
 ├── data/
 │   ├── KCM_data/             # King County Metro GTFS text files
 │   ├── pgc_gtfs/             # Consolidated Puget Sound GTFS (downloaded; git-ignored)
@@ -70,10 +73,12 @@ Run the notebooks from inside `Notebooks/`, because all paths are relative (`../
 
 1. **`kcmetro_etl.ipynb`**: run the cells in order through the frequency loop. This downloads the GTFS feed into `data/pgc_gtfs/` and writes `data/serv_dow.csv` and every file in `data/freq_data/`. The cells under *"Scripts: UNDER CONSTRUCTION"* are still being refactored and will not run yet.
 2. **`mapping.ipynb`**: builds `data/shapes.geojson` and `data/route_shape_ids.csv`, then saves the HTML maps to `data/`. Open those HTML files in a browser to view them.
-3. **Dashboard (stub)**:
+3. **Dashboard**: from the repo root,
    ```bash
-   streamlit run Notebooks/streamlit_test.py
+   pip install -r requirements.txt
+   streamlit run streamlit_app.py
    ```
+   The map page reads `data/freq_data/`, `data/shapes.geojson` and `data/route_shape_ids.csv`. Pick a day type and time window in the sidebar, choose median or mean headway, and limit the map to routes at or above a frequency tier (for example "15 min or better"). Hover a route for its headway and first and last departure. Basemap tiles are CARTO Positron through Folium, so no API key is needed. Routes without a shape yet (Sound Transit lines) are listed under the map.
 
 ## Frequency output format
 
