@@ -17,3 +17,4 @@ data/pgc_gtfs/stops.txt
 data/pgc_gtfs/transfers.txt
 data/pgc_gtfs/translations.txt
 data/pgc_gtfs/trips.txt
+/data

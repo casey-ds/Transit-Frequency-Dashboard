@@ -1,155 +1,188 @@
-route_short_name,mean_gap,median_gap,first,last,trip_count
-1,0 days 00:14:02.705956,0 days 00:15:00,0 days 15:00:03,0 days 18:59:56,134
-1 Line,0 days 00:08:27.731421,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,532
-10,0 days 00:19:49.373684,0 days 00:20:00,0 days 15:00:00,0 days 18:59:20,106
-101,0 days 00:15:54.774147,0 days 00:15:00,0 days 15:00:04,0 days 19:00:00,118
-102,0 days 00:24:58.296195,0 days 00:22:00,0 days 15:15:00,0 days 18:59:55,17
-105,0 days 00:15:14.008183,0 days 00:15:00,0 days 15:00:00,0 days 18:59:00,100
-106,0 days 00:14:22.337316,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,133
-107,0 days 00:14:44.068441,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,133
-11,0 days 00:20:04.451730,0 days 00:20:00,0 days 15:00:37,0 days 18:59:50,118
-111,0 days 00:15:32.634315,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,93
-113,0 days 00:30:00,0 days 00:30:00,0 days 16:00:00,0 days 18:14:00,8
-118,0 days 00:47:43.184782,0 days 00:54:30,0 days 15:00:00,0 days 18:51:00,38
-119,0 days 03:28:00,0 days 03:28:00,0 days 15:30:00,0 days 18:58:00,13
-12,0 days 00:20:09.745454,0 days 00:20:00,0 days 15:00:14,0 days 18:59:34,104
-121,0 days 00:44:49.051948,0 days 00:45:00,0 days 15:45:00,0 days 18:54:25,16
-124,0 days 00:15:03.063777,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,137
-125,0 days 00:22:10.814258,0 days 00:20:00,0 days 15:00:26,0 days 19:00:00,86
-128,0 days 00:19:09.061323,0 days 00:20:00,0 days 15:00:00,0 days 19:00:00,103
-13,0 days 00:17:03.280210,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,92
-131,0 days 00:30:07.599078,0 days 00:30:00,0 days 15:00:00,0 days 18:59:47,82
-132,0 days 00:30:10.878313,0 days 00:30:00,0 days 15:00:12,0 days 19:00:00,84
-14,0 days 00:14:58.889033,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,135
-148,0 days 00:31:35.150743,0 days 00:30:00,0 days 15:00:06,0 days 19:00:00,60
-150,0 days 00:15:30.896743,0 days 00:15:00,0 days 15:00:08,0 days 18:59:57,133
-153,0 days 00:31:59.431554,0 days 00:33:00,0 days 15:00:00,0 days 18:59:49,55
-156,0 days 00:25:05.475609,0 days 00:28:00,0 days 15:00:00,0 days 19:00:00,80
-160,0 days 00:15:41.069654,0 days 00:15:27.500000,0 days 15:00:00,0 days 19:00:00,131
-161,0 days 00:17:34.802902,0 days 00:15:00,0 days 15:00:00,0 days 18:59:23,100
-164,0 days 00:14:55.345664,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,130
-166,0 days 00:15:02.481513,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,104
-168,0 days 00:17:34.946138,0 days 00:15:00,0 days 15:00:00,0 days 18:59:55,89
-17,0 days 00:40:46.575757,0 days 00:41:00,0 days 15:45:00,0 days 18:33:00,8
-181,0 days 00:14:58.669473,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,132
-182,0 days 00:34:40.653958,0 days 00:35:00,0 days 15:00:17,0 days 19:00:00,62
-183,0 days 00:31:27.920852,0 days 00:31:00,0 days 15:00:15,0 days 18:59:34,66
-184,0 days 00:24:09.600600,0 days 00:21:00,0 days 15:00:00,0 days 18:58:33,85
-187,0 days 00:34:46.534954,0 days 00:35:00,0 days 15:00:00,0 days 19:00:00,62
-193,0 days 00:24:10.511904,0 days 00:28:10,0 days 15:09:00,0 days 18:42:00,15
-2,0 days 00:16:20.503164,0 days 00:15:00,0 days 15:00:07,0 days 18:59:46,154
-2 Line,0 days 00:08:31.863481,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,528
-203,0 days 00:29:41.799065,0 days 00:30:00,0 days 15:00:59,0 days 19:00:00,67
-204,0 days 00:40:13.774647,0 days 00:32:00,0 days 15:00:31,0 days 18:45:00,70
-21,0 days 00:16:55.906172,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,144
-215,0 days 01:01:49.462809,0 days 01:29:00,0 days 15:00:00,0 days 19:00:00,57
-218,0 days 00:30:06.444444,0 days 00:30:00,0 days 16:23:00,0 days 18:58:00,15
-22,0 days 01:16:26.203389,0 days 01:16:00,0 days 15:06:00,0 days 18:59:35,27
-220,0 days 00:15:03.068702,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,126
-222,0 days 00:29:42.402234,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,63
-223,0 days 00:19:52.381936,0 days 00:20:00,0 days 15:00:00,0 days 19:00:00,101
-224,0 days 01:03:44.918518,0 days 00:58:00,0 days 15:01:00,0 days 18:58:43,60
-225,0 days 00:29:57.207407,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,62
-226,0 days 00:20:38.271555,0 days 00:20:00,0 days 15:00:08,0 days 19:00:00,80
-230,0 days 00:59:49.514893,0 days 01:00:00,0 days 15:00:05,0 days 18:59:01,33
-231,0 days 01:00:14.510288,0 days 01:00:00,0 days 15:15:00,0 days 18:55:00,34
-239,0 days 00:30:10.401294,0 days 00:30:00,0 days 15:00:04,0 days 18:59:57,68
-24,0 days 00:30:07.179045,0 days 00:30:00,0 days 15:00:05,0 days 19:00:00,70
-240,0 days 00:14:57.216354,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,124
-245,0 days 00:14:52.416616,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,124
-249,0 days 00:32:02.872576,0 days 00:32:00,0 days 15:00:35,0 days 18:59:34,122
-250,0 days 00:15:01.805628,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,131
-255,0 days 00:11:36.192061,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,147
-256,0 days 00:29:38.370370,0 days 00:30:00,0 days 15:14:00,0 days 19:00:00,16
-269,0 days 00:15:30.853153,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,83
-27,0 days 00:29:54.482849,0 days 00:30:00,0 days 15:01:34,0 days 18:58:54,64
-270,0 days 00:15:00.052208,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,120
-28,0 days 00:20:03.187265,0 days 00:15:00,0 days 15:00:09,0 days 18:59:00,85
-3,0 days 00:29:59.625310,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,82
-303,0 days 00:47:04.127659,0 days 00:42:00,0 days 15:50:00,0 days 18:57:00,12
-31,0 days 00:22:41.033142,0 days 00:20:00,0 days 15:00:00,0 days 19:00:00,73
-32,0 days 00:22:48.719718,0 days 00:20:00,0 days 15:00:00,0 days 18:59:44,86
-322,0 days 00:21:25.793750,0 days 00:17:00,0 days 16:10:00,0 days 18:59:34,15
-33,0 days 00:29:56.302504,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,64
-331,0 days 00:20:52.029569,0 days 00:20:00,0 days 15:00:10,0 days 19:00:00,84
-333,0 days 00:15:00.176360,0 days 00:15:00,0 days 15:00:26,0 days 18:59:49,128
-345,0 days 00:19:56.812328,0 days 00:20:00,0 days 15:00:06,0 days 18:59:32,86
-346,0 days 00:30:03.840909,0 days 00:30:00,0 days 15:00:55,0 days 18:59:29,68
-348,0 days 00:16:46.648695,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,128
-36,0 days 00:08:06.237603,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,236
-365,0 days 00:21:09.533430,0 days 00:20:00,0 days 15:00:06,0 days 19:00:00,87
-4,0 days 00:14:14.505563,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,209
-40,0 days 00:11:05.316239,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,178
-43,0 days 00:37:00,0 days 00:37:00,0 days 15:01:06,0 days 18:59:00,38
-44,0 days 00:09:50.379968,0 days 00:10:00,0 days 15:00:18,0 days 19:00:00,214
-45,0 days 00:12:48.160281,0 days 00:12:00,0 days 15:00:00,0 days 18:59:40,159
-48,0 days 00:14:23.333333,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,151
-49,0 days 00:19:18.495850,0 days 00:20:00,0 days 15:00:00,0 days 19:00:00,136
-5,0 days 00:14:56.534210,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,136
-50,0 days 00:19:10.734309,0 days 00:20:00,0 days 15:00:00,0 days 19:00:00,105
-510,0 days 00:19:58.080000,0 days 00:20:00,0 days 15:00:00,0 days 18:58:00,58
-512,0 days 00:15:05.165562,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,294
-513,0 days 00:30:31.463414,0 days 00:30:00,0 days 15:05:00,0 days 18:58:00,64
-522,0 days 00:17:08.514970,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,151
-532,0 days 00:25:03.947368,0 days 00:25:00,0 days 15:00:00,0 days 19:00:00,46
-535,0 days 00:29:56.860465,0 days 00:30:00,0 days 15:06:00,0 days 18:56:00,124
-542,0 days 00:22:22.718146,0 days 00:21:00,0 days 15:00:06,0 days 19:00:00,79
-545,0 days 00:10:58.781211,0 days 00:11:00,0 days 15:00:00,0 days 19:00:00,157
-556,0 days 00:14:52.947368,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,136
-56,0 days 00:57:10.200000,0 days 00:40:00,0 days 16:00:00,0 days 18:59:39,7
-560,0 days 00:30:04.411483,0 days 00:30:00,0 days 15:00:00,0 days 18:59:41,132
-566,0 days 00:26:51.987654,0 days 00:25:00,0 days 15:04:00,0 days 18:54:00,25
-57,0 days 00:32:18.338709,0 days 00:29:30,0 days 15:31:00,0 days 18:18:00,8
-574,0 days 00:15:50.921985,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,252
-577,0 days 00:20:18.197183,0 days 00:25:00,0 days 15:00:47,0 days 18:15:00,78
-578,0 days 00:29:43.592592,0 days 00:30:00,0 days 15:05:00,0 days 18:58:00,126
-590,0 days 00:10:54.026578,0 days 00:10:00,0 days 15:00:00,0 days 18:59:14,92
-592,0 days 00:30:27.805970,0 days 00:30:00,0 days 15:07:00,0 days 18:57:00,36
-594,0 days 00:29:53.057324,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,128
-595,0 days 01:00:16.363636,0 days 01:02:00,0 days 15:05:00,0 days 18:51:00,12
-596,0 days 00:25:11.250000,0 days 00:20:00,0 days 15:07:00,0 days 18:44:00,38
-60,0 days 00:11:51.324815,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,165
-61,0 days 00:15:02.550497,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,150
-62,0 days 00:12:10.101717,0 days 00:11:00,0 days 15:00:30,0 days 19:00:00,157
-630,0 days 00:29:21.190140,0 days 00:30:00,0 days 16:00:00,0 days 18:59:41,22
-631,0 days 00:35:00,0 days 00:35:00,0 days 15:12:00,0 days 18:59:10,96
-635,0 days 00:32:32.664516,0 days 00:32:00,0 days 15:00:55,0 days 18:53:00,104
-65,0 days 00:14:57.502170,0 days 00:15:00,0 days 15:00:27,0 days 18:59:53,156
-67,0 days 00:15:01.271844,0 days 00:15:00,0 days 15:00:35,0 days 18:59:53,156
-7,0 days 00:08:56.981978,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,256
-70,0 days 00:11:12.688435,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,192
-72,0 days 00:09:55.741030,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,203
-75,0 days 00:15:00.959824,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,134
-77,0 days 00:15:01.829229,0 days 00:15:00,0 days 15:00:00,0 days 19:00:00,134
-773,0 days 00:39:55.113475,0 days 00:40:00,0 days 15:00:50,0 days 19:00:00,76
-775,0 days 00:35:50.289017,0 days 00:40:00,0 days 15:00:28,0 days 19:00:00,112
-79,0 days 00:36:20.805869,0 days 00:30:00,0 days 15:00:03,0 days 18:59:37,39
-8,0 days 00:11:58.061377,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,155
-9,0 days 00:29:34.853448,0 days 00:30:00,0 days 15:30:00,0 days 18:22:00,11
-902,0 days 00:30:14.230936,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,128
-903,0 days 00:30:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,128
-906,0 days 00:24:54.653392,0 days 00:21:09,0 days 15:00:00,0 days 18:59:23,154
-907,0 days 01:00:30.671428,0 days 01:00:00,0 days 15:00:17,0 days 17:34:00,36
-914,0 days 00:31:25.048780,0 days 00:32:00,0 days 15:00:00,0 days 17:04:00,32
-915,0 days 00:40:49,0 days 00:35:00,0 days 15:14:00,0 days 18:59:35,72
-917,0 days 00:39:28.068085,0 days 00:40:00,0 days 15:01:05,0 days 19:00:00,100
-930,0 days 00:30:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,120
-931,0 days 00:29:53.536437,0 days 00:30:00,0 days 15:00:00,0 days 18:59:22,56
-973,0 days 00:40:15,0 days 00:40:00,0 days 15:00:00,0 days 18:55:00,76
-975,0 days 01:07:49.090909,0 days 01:00:00,0 days 15:00:00,0 days 18:58:00,40
-A Line,0 days 00:10:11.812191,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,222
-B Line,0 days 00:10:41.478456,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,173
-C Line,0 days 00:09:59.062925,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,219
-D Line,0 days 00:08:19.654605,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,230
-Duvall-Monroe Shuttle,0 days 01:08:00,0 days 01:08:00,0 days 16:42:00,0 days 18:58:00,24
-E Line,0 days 00:07:10.668554,0 days 00:08:00,0 days 15:00:00,0 days 19:00:00,272
-Easy Loop,0 days 00:38:40,0 days 00:45:00,0 days 15:00:00,0 days 16:18:00,12
-F Line,0 days 00:11:39.911553,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,160
-First Hill Streetcar,0 days 00:12:12.032085,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,154
-G Line,0 days 00:06:01.331689,0 days 00:06:00,0 days 15:00:00,0 days 19:00:00,166
-H Line,0 days 00:09:24.882936,0 days 00:10:00,0 days 15:00:00,0 days 19:00:00,220
-N Line,0 days 00:45:00,0 days 00:45:00,0 days 15:45:00,0 days 18:44:00,40
-S Line,0 days 00:32:34.333333,0 days 00:25:00,0 days 15:02:00,0 days 18:57:00,120
-South Lake Union Streetcar,0 days 00:12:06.957692,0 days 00:12:00,0 days 15:00:56,0 days 18:59:32,151
-T Line,0 days 00:12:00,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,160
-Valley Shuttle,0 days 01:08:00,0 days 01:08:00,0 days 15:05:37,0 days 18:59:59,52
+,route_short_name,route_id,service_id,dow,mean,median,min,max,first,last,trip_id,median
+0,1,100001,91737,weekday,0 days 00:14:00,0 days 00:15:00,0 days 00:02:00,0 days 00:16:00,0 days 15:03:00,0 days 18:58:00,38,medium
+1,1 Line,100479,LLR_2026-10-19_20260903_Link_Fall26PHActive_Weekday,weekday,0 days 00:08:00,0 days 00:08:00,0 days 00:05:00,0 days 00:30:00,0 days 15:03:30,0 days 18:55:30,80,rapid
+2,10,100002,91737,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:17:00,0 days 00:21:00,0 days 15:12:00,0 days 18:54:00,27,medium
+3,101,100003,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:12:00,0 days 00:30:00,0 days 15:04:00,0 days 18:57:00,36,medium
+4,102,100487,91737,weekday,0 days 00:25:00,0 days 00:22:00,0 days 00:13:00,0 days 00:42:00,0 days 15:15:00,0 days 17:41:00,8,medium
+5,105,100004,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:14:00,0 days 00:30:00,0 days 15:00:00,0 days 18:45:00,32,medium
+6,106,100005,91737,weekday,0 days 00:14:00,0 days 00:15:00,0 days 00:10:00,0 days 00:20:00,0 days 15:01:00,0 days 18:51:00,40,medium
+7,107,100006,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:05:00,0 days 00:42:00,0 days 15:00:00,0 days 19:00:00,40,medium
+8,11,100009,91737,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:19:00,0 days 00:22:00,0 days 15:11:00,0 days 18:57:00,27,medium
+9,111,100011,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:11:00,0 days 00:34:00,0 days 15:00:00,0 days 19:00:00,35,medium
+10,113,100012,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 16:00:00,0 days 17:30:00,4,few trips
+11,118,100016,91737,weekday,0 days 00:48:00,0 days 00:54:00,0 days 00:10:00,0 days 02:03:00,0 days 15:10:00,0 days 18:41:00,12,low
+12,119,100017,91737,weekday,0 days 03:28:00,0 days 03:28:00,0 days 03:28:00,0 days 03:28:00,0 days 15:30:00,0 days 18:58:00,3,few trips
+13,12,100018,91737,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:17:00,0 days 00:22:00,0 days 15:01:00,0 days 18:46:00,26,medium
+14,121,100020,91737,weekday,0 days 00:45:00,0 days 00:45:00,0 days 00:44:00,0 days 00:45:00,0 days 15:45:00,0 days 18:36:00,8,low
+15,124,100023,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:13:00,0 days 00:18:00,0 days 15:00:00,0 days 19:00:00,38,medium
+16,125,100024,91737,weekday,0 days 00:22:00,0 days 00:20:00,0 days 00:18:00,0 days 00:32:00,0 days 15:05:00,0 days 19:00:00,24,medium
+17,128,100026,91737,weekday,0 days 00:19:00,0 days 00:20:00,0 days 00:05:00,0 days 00:23:00,0 days 15:01:00,0 days 18:44:00,33,medium
+18,13,100028,91737,weekday,0 days 00:17:00,0 days 00:15:00,0 days 00:06:00,0 days 00:48:00,0 days 15:20:00,0 days 18:56:00,29,medium
+19,131,100030,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:28:00,0 days 00:32:00,0 days 15:01:00,0 days 18:40:00,19,few trips
+20,132,100031,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:27:00,0 days 00:33:00,0 days 15:13:00,0 days 18:53:00,21,few trips
+21,14,100039,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:16:00,0 days 15:11:00,0 days 18:57:00,38,medium
+22,148,100042,91737,weekday,0 days 00:32:00,0 days 00:30:00,0 days 00:28:00,0 days 00:45:00,0 days 15:12:00,0 days 18:58:00,18,few trips
+23,150,100045,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:04:00,0 days 00:30:00,0 days 15:01:00,0 days 18:46:00,39,medium
+24,153,100048,91737,weekday,0 days 00:32:00,0 days 00:33:00,0 days 00:23:00,0 days 00:40:00,0 days 15:05:00,0 days 18:44:00,18,low
+25,156,100489,91737,weekday,0 days 00:25:00,0 days 00:28:00,0 days 00:14:00,0 days 00:35:00,0 days 15:00:00,0 days 19:00:00,24,medium
+26,160,102720,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:11:00,0 days 00:30:00,0 days 15:08:00,0 days 18:52:00,38,medium
+27,161,102719,91737,weekday,0 days 00:18:00,0 days 00:15:00,0 days 00:13:00,0 days 00:36:00,0 days 15:10:00,0 days 18:52:00,30,medium
+28,164,100057,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:16:00,0 days 15:00:00,0 days 19:00:00,40,medium
+29,166,100058,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:17:00,0 days 15:00:00,0 days 18:59:00,35,medium
+30,168,100060,91737,weekday,0 days 00:18:00,0 days 00:15:00,0 days 00:11:00,0 days 00:33:00,0 days 15:00:00,0 days 18:58:00,29,medium
+31,17,100062,91737,weekday,0 days 00:41:00,0 days 00:41:00,0 days 00:40:00,0 days 00:42:00,0 days 15:45:00,0 days 17:45:00,4,low
+32,181,100072,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:18:00,0 days 15:00:00,0 days 19:00:00,40,medium
+33,182,100073,91737,weekday,0 days 00:35:00,0 days 00:35:00,0 days 00:29:00,0 days 00:37:00,0 days 15:18:00,0 days 19:00:00,16,low
+34,183,100074,91737,weekday,0 days 00:31:00,0 days 00:31:00,0 days 00:21:00,0 days 00:41:00,0 days 15:01:00,0 days 18:57:00,19,low
+35,184,102718,91737,weekday,0 days 00:24:00,0 days 00:21:00,0 days 00:18:00,0 days 00:43:00,0 days 15:08:00,0 days 18:49:00,20,medium
+36,187,102757,91737,weekday,0 days 00:35:00,0 days 00:35:00,0 days 00:31:00,0 days 00:37:00,0 days 15:22:00,0 days 19:00:00,16,low
+37,193,100495,91737,weekday,0 days 00:24:00,0 days 00:28:00,0 days 00:08:00,0 days 00:36:00,0 days 15:09:00,0 days 17:39:00,7,medium
+38,2,100089,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:03:00,0 days 00:53:00,0 days 15:06:00,0 days 18:47:00,44,medium
+39,2 Line,2LINE,LLR_2026-10-19_20260903_Link_Fall26PHActive_Weekday,weekday,0 days 00:09:00,0 days 00:08:00,0 days 00:04:00,0 days 00:30:00,0 days 15:01:30,0 days 18:57:30,77,rapid
+40,203,102755,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:25:00,0 days 00:33:00,0 days 15:05:00,0 days 19:00:00,20,few trips
+41,204,102652,91737,weekday,0 days 00:40:00,0 days 00:32:00,0 days 00:28:00,0 days 01:04:00,0 days 15:22:00,0 days 18:29:00,11,low
+42,21,100101,91737,weekday,0 days 00:17:00,0 days 00:15:00,0 days 00:00:00,0 days 01:00:00,0 days 15:10:00,0 days 18:53:00,41,medium
+43,215,102769,91737,weekday,0 days 01:02:00,0 days 01:29:00,0 days 00:30:00,0 days 01:31:00,0 days 15:10:00,0 days 18:40:00,17,low
+44,218,100459,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 00:31:00,0 days 16:23:00,0 days 18:53:00,6,few trips
+45,22,100111,91737,weekday,0 days 01:16:00,0 days 01:16:00,0 days 01:09:00,0 days 01:20:00,0 days 15:06:00,0 days 18:55:00,7,low
+46,220,102764,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:13:00,0 days 00:17:00,0 days 15:01:00,0 days 18:55:00,35,medium
+47,222,102753,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:26:00,0 days 00:37:00,0 days 15:00:00,0 days 19:00:00,21,few trips
+48,223,102752,91737,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:16:00,0 days 00:27:00,0 days 15:00:00,0 days 19:00:00,30,medium
+49,224,102653,91737,weekday,0 days 01:04:00,0 days 00:58:00,0 days 00:53:00,0 days 01:13:00,0 days 15:42:00,0 days 18:51:00,9,low
+50,225,102701,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:23:00,0 days 00:36:00,0 days 15:05:00,0 days 19:00:00,21,few trips
+51,226,102552,91737,weekday,0 days 00:21:00,0 days 00:20:00,0 days 00:17:00,0 days 00:35:00,0 days 15:09:00,0 days 18:48:00,27,medium
+52,230,102705,91737,weekday,0 days 01:00:00,0 days 01:00:00,0 days 00:56:00,0 days 01:04:00,0 days 15:42:00,0 days 18:50:00,10,low
+53,231,102703,91737,weekday,0 days 01:00:00,0 days 01:00:00,0 days 00:57:00,0 days 01:02:00,0 days 15:15:00,0 days 18:20:00,8,low
+54,239,102702,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:24:00,0 days 00:34:00,0 days 15:20:00,0 days 18:58:00,20,few trips
+55,24,100132,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:27:00,0 days 00:32:00,0 days 15:13:00,0 days 18:53:00,19,few trips
+56,240,100133,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:21:00,0 days 15:00:00,0 days 18:50:00,40,medium
+57,245,100136,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:23:00,0 days 15:00:00,0 days 19:00:00,40,medium
+58,249,102756,91737,weekday,0 days 00:32:00,0 days 00:32:00,0 days 00:32:00,0 days 00:33:00,0 days 15:06:00,0 days 18:50:00,17,low
+59,250,102704,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:10:00,0 days 00:18:00,0 days 15:05:00,0 days 18:50:00,40,medium
+60,255,100146,91737,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:06:00,0 days 00:28:00,0 days 15:00:00,0 days 18:59:00,48,high
+61,256,102754,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:24:00,0 days 00:32:00,0 days 15:14:00,0 days 18:47:00,8,few trips
+62,269,100160,91737,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:13:00,0 days 00:32:00,0 days 15:07:00,0 days 18:46:00,35,medium
+63,27,100161,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:28:00,0 days 00:33:00,0 days 15:03:00,0 days 18:45:00,17,few trips
+64,270,102766,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:17:00,0 days 15:00:00,0 days 19:00:00,37,medium
+65,28,100169,91737,weekday,0 days 00:20:00,0 days 00:15:00,0 days 00:13:00,0 days 00:32:00,0 days 15:05:00,0 days 18:50:00,24,medium
+66,3,100173,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:28:00,0 days 00:32:00,0 days 15:01:00,0 days 18:34:00,18,few trips
+67,303,100177,91737,weekday,0 days 00:47:00,0 days 00:42:00,0 days 00:39:00,0 days 01:08:00,0 days 15:50:00,0 days 18:23:00,4,low
+68,31,100184,91737,weekday,0 days 00:23:00,0 days 00:20:00,0 days 00:18:00,0 days 00:32:00,0 days 15:13:00,0 days 19:00:00,25,medium
+69,32,100193,91737,weekday,0 days 00:23:00,0 days 00:20:00,0 days 00:19:00,0 days 00:31:00,0 days 15:00:00,0 days 18:45:00,23,medium
+70,322,102729,91737,weekday,0 days 00:21:00,0 days 00:17:00,0 days 00:14:00,0 days 00:49:00,0 days 16:10:00,0 days 18:49:00,7,medium
+71,33,100194,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:23:00,0 days 00:32:00,0 days 15:05:00,0 days 18:38:00,18,few trips
+72,331,100196,91737,weekday,0 days 00:21:00,0 days 00:20:00,0 days 00:18:00,0 days 00:32:00,0 days 15:04:00,0 days 18:46:00,26,medium
+73,333,102746,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:16:00,0 days 15:02:00,0 days 18:58:00,37,medium
+74,345,100202,91737,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:18:00,0 days 00:30:00,0 days 15:12:00,0 days 18:54:00,28,medium
+75,346,100203,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:29:00,0 days 00:31:00,0 days 15:14:00,0 days 18:58:00,17,few trips
+76,348,100205,91737,weekday,0 days 00:17:00,0 days 00:15:00,0 days 00:12:00,0 days 00:32:00,0 days 15:11:00,0 days 18:55:00,37,medium
+77,36,100210,91737,weekday,0 days 00:08:00,0 days 00:08:00,0 days 00:03:00,0 days 00:23:00,0 days 15:00:00,0 days 19:00:00,68,rapid
+78,365,102744,91737,weekday,0 days 00:21:00,0 days 00:20:00,0 days 00:18:00,0 days 00:30:00,0 days 15:02:00,0 days 18:40:00,24,medium
+79,4,100219,91737,weekday,0 days 00:14:00,0 days 00:15:00,0 days 00:02:00,0 days 00:33:00,0 days 15:00:00,0 days 18:45:00,54,medium
+80,40,102574,91737,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:07:00,0 days 00:17:00,0 days 15:00:00,0 days 19:00:00,56,high
+81,43,100223,91737,weekday,0 days 00:37:00,0 days 00:37:00,0 days 00:37:00,0 days 00:37:00,0 days 15:18:00,0 days 18:33:00,3,low
+82,44,100224,91737,weekday,0 days 00:10:00,0 days 00:10:00,0 days 00:05:00,0 days 00:20:00,0 days 15:02:00,0 days 19:00:00,57,high
+83,45,100225,91737,weekday,0 days 00:13:00,0 days 00:12:00,0 days 00:10:00,0 days 00:19:00,0 days 15:08:00,0 days 18:59:00,45,high
+84,48,100228,91737,weekday,0 days 00:14:00,0 days 00:15:00,0 days 00:05:00,0 days 00:17:00,0 days 15:00:00,0 days 19:00:00,39,medium
+85,49,100447,91737,weekday,0 days 00:19:00,0 days 00:20:00,0 days 00:10:00,0 days 00:23:00,0 days 15:00:00,0 days 19:00:00,29,medium
+86,5,100229,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:11:00,0 days 00:18:00,0 days 15:00:00,0 days 19:00:00,39,medium
+87,50,100230,91737,weekday,0 days 00:19:00,0 days 00:20:00,0 days 00:10:00,0 days 00:22:00,0 days 15:15:00,0 days 19:00:00,32,medium
+88,510,510,H:121:0:Weekday:4:26SEP:12345,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:15:00,0 days 00:25:00,0 days 15:10:00,0 days 18:30:00,26,medium
+89,510,510,H:123:0:Weekday:1:26SEP:12345,weekday,0 days 00:20:00,0 days 00:20:00,0 days 00:15:00,0 days 00:25:00,0 days 15:10:00,0 days 18:30:00,26,medium
+90,512,512,H:121:0:Weekday:4:26SEP:12345,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:13:00,0 days 00:21:00,0 days 15:00:00,0 days 19:00:00,72,medium
+91,512,512,H:123:0:Weekday:1:26SEP:12345,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:13:00,0 days 00:21:00,0 days 15:00:00,0 days 19:00:00,72,medium
+92,513,513,H:121:0:Weekday:4:26SEP:12345,weekday,0 days 00:31:00,0 days 00:30:00,0 days 00:26:00,0 days 00:35:00,0 days 15:05:00,0 days 18:40:00,30,few trips
+93,513,513,H:123:0:Weekday:1:26SEP:12345,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:22:00,0 days 00:35:00,0 days 15:05:00,0 days 18:40:00,30,few trips
+94,522,100232,91737,weekday,0 days 00:17:00,0 days 00:15:00,0 days 00:12:00,0 days 00:33:00,0 days 15:02:00,0 days 18:50:00,37,medium
+95,532,40-532,H:121:0:Weekday:4:26SEP:12345,weekday,0 days 00:25:00,0 days 00:25:00,0 days 00:15:00,0 days 01:00:00,0 days 15:05:00,0 days 18:35:00,22,medium
+96,532,40-532,H:123:0:Weekday:1:26SEP:12345,weekday,0 days 00:24:00,0 days 00:24:00,0 days 00:15:00,0 days 01:00:00,0 days 15:05:00,0 days 18:35:00,22,medium
+97,535,535,H:121:0:Weekday:4:26SEP:12345,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:24:00,0 days 00:34:00,0 days 15:20:00,0 days 18:50:00,38,few trips
+98,535,535,H:123:0:Weekday:1:26SEP:12345,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:24:00,0 days 00:35:00,0 days 15:20:00,0 days 18:50:00,38,few trips
+99,542,100511,91737,weekday,0 days 00:22:00,0 days 00:21:00,0 days 00:17:00,0 days 00:32:00,0 days 15:19:00,0 days 18:52:00,24,medium
+100,545,100236,91737,weekday,0 days 00:11:00,0 days 00:11:00,0 days 00:06:00,0 days 00:16:00,0 days 15:02:00,0 days 18:58:00,52,high
+101,556,100451,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:11:00,0 days 00:19:00,0 days 15:00:00,0 days 19:00:00,39,medium
+102,56,100242,91737,weekday,0 days 00:57:00,0 days 00:40:00,0 days 00:38:00,0 days 01:22:00,0 days 16:00:00,0 days 18:41:00,4,low
+103,560,560,2,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:23:00,0 days 00:42:00,0 days 15:00:00,0 days 18:45:00,60,few trips
+104,560,560,6,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:23:00,0 days 00:42:00,0 days 15:00:00,0 days 18:45:00,60,few trips
+105,560,560,a-3,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:23:00,0 days 00:42:00,0 days 15:00:00,0 days 18:45:00,60,few trips
+106,566,102734,91737,weekday,0 days 00:27:00,0 days 00:25:00,0 days 00:16:00,0 days 00:47:00,0 days 15:05:00,0 days 18:34:00,11,medium
+107,57,100246,91737,weekday,0 days 00:32:00,0 days 00:30:00,0 days 00:20:00,0 days 00:50:00,0 days 15:31:00,0 days 17:41:00,5,few trips
+108,574,574,2,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:11:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,105,medium
+109,574,574,6,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:11:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,105,medium
+110,574,574,a-3,weekday,0 days 00:16:00,0 days 00:15:00,0 days 00:11:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,105,medium
+111,577,577,2,weekday,0 days 00:20:00,0 days 00:25:00,0 days 00:10:00,0 days 00:30:00,0 days 15:23:00,0 days 17:22:00,30,medium
+112,577,577,6,weekday,0 days 00:20:00,0 days 00:25:00,0 days 00:10:00,0 days 00:30:00,0 days 15:23:00,0 days 17:22:00,30,medium
+113,577,577,a-3,weekday,0 days 00:20:00,0 days 00:25:00,0 days 00:10:00,0 days 00:30:00,0 days 15:23:00,0 days 17:22:00,30,medium
+114,578,578,2,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:20:00,0 days 00:42:00,0 days 15:05:00,0 days 18:58:00,69,few trips
+115,578,578,6,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:20:00,0 days 00:42:00,0 days 15:05:00,0 days 18:58:00,69,few trips
+116,578,578,a-3,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:20:00,0 days 00:42:00,0 days 15:05:00,0 days 18:58:00,69,few trips
+117,590,590,2,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:01:00,0 days 00:18:00,0 days 15:00:00,0 days 18:15:00,63,high
+118,590,590,6,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:01:00,0 days 00:18:00,0 days 15:00:00,0 days 18:15:00,63,high
+119,590,590,a-3,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:01:00,0 days 00:18:00,0 days 15:00:00,0 days 18:15:00,63,high
+120,592,592,2,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:01:00,0 days 00:40:00,0 days 15:07:00,0 days 18:17:00,27,few trips
+121,592,592,6,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:01:00,0 days 00:40:00,0 days 15:07:00,0 days 18:17:00,27,few trips
+122,592,592,a-3,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:01:00,0 days 00:40:00,0 days 15:07:00,0 days 18:17:00,27,few trips
+123,594,594,2,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:15:00,0 days 00:36:00,0 days 15:00:00,0 days 19:00:00,51,few trips
+124,594,594,6,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:15:00,0 days 00:36:00,0 days 15:00:00,0 days 19:00:00,51,few trips
+125,594,594,a-3,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:15:00,0 days 00:36:00,0 days 15:00:00,0 days 19:00:00,51,few trips
+126,595,595,2,weekday,0 days 01:00:00,0 days 01:02:00,0 days 00:48:00,0 days 01:06:00,0 days 15:05:00,0 days 17:07:00,9,low
+127,595,595,6,weekday,0 days 01:00:00,0 days 01:02:00,0 days 00:48:00,0 days 01:06:00,0 days 15:05:00,0 days 17:07:00,9,low
+128,595,595,a-3,weekday,0 days 01:00:00,0 days 01:02:00,0 days 00:48:00,0 days 01:06:00,0 days 15:05:00,0 days 17:07:00,9,low
+129,596,596,2,weekday,0 days 00:25:00,0 days 00:20:00,0 days 00:20:00,0 days 00:50:00,0 days 15:07:00,0 days 18:27:00,27,medium
+130,596,596,6,weekday,0 days 00:25:00,0 days 00:20:00,0 days 00:20:00,0 days 00:50:00,0 days 15:07:00,0 days 18:27:00,27,medium
+131,596,596,a-3,weekday,0 days 00:25:00,0 days 00:20:00,0 days 00:20:00,0 days 00:50:00,0 days 15:07:00,0 days 18:27:00,27,medium
+132,60,100249,91737,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:10:00,0 days 00:14:00,0 days 15:00:00,0 days 19:00:00,52,high
+133,61,102747,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:14:00,0 days 00:18:00,0 days 15:08:00,0 days 18:59:00,37,medium
+134,62,100252,91737,weekday,0 days 00:12:00,0 days 00:11:00,0 days 00:09:00,0 days 00:17:00,0 days 15:01:00,0 days 19:00:00,49,high
+135,630,102634,91737,weekday,0 days 00:29:00,0 days 00:30:00,0 days 00:28:00,0 days 00:30:00,0 days 16:00:00,0 days 18:30:00,6,few trips
+136,631,102636,91737,weekday,0 days 00:35:00,0 days 00:35:00,0 days 00:35:00,0 days 00:35:00,0 days 15:12:00,0 days 18:54:00,14,low
+137,635,102647,91737,weekday,0 days 00:33:00,0 days 00:32:00,0 days 00:28:00,0 days 00:41:00,0 days 15:15:00,0 days 18:41:00,15,low
+138,65,100254,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:18:00,0 days 15:02:00,0 days 18:46:00,38,medium
+139,67,100259,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:12:00,0 days 00:18:00,0 days 15:04:00,0 days 18:57:00,37,medium
+140,7,100263,91737,weekday,0 days 00:09:00,0 days 00:08:00,0 days 00:00:00,0 days 00:32:00,0 days 15:00:00,0 days 19:00:00,79,rapid
+141,70,100264,91737,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:07:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,49,high
+142,72,102768,91737,weekday,0 days 00:10:00,0 days 00:10:00,0 days 00:08:00,0 days 00:12:00,0 days 15:03:00,0 days 18:56:00,58,high
+143,75,100269,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:10:00,0 days 00:17:00,0 days 15:07:00,0 days 18:57:00,38,medium
+144,77,100271,91737,weekday,0 days 00:15:00,0 days 00:15:00,0 days 00:11:00,0 days 00:18:00,0 days 15:00:00,0 days 18:53:00,38,medium
+145,773,100272,91737,weekday,0 days 00:40:00,0 days 00:40:00,0 days 00:39:00,0 days 00:44:00,0 days 15:25:00,0 days 19:00:00,13,low
+146,775,100481,91737,weekday,0 days 00:36:00,0 days 00:40:00,0 days 00:25:00,0 days 00:40:00,0 days 15:01:00,0 days 19:00:00,15,low
+147,79,102732,91737,weekday,0 days 00:36:00,0 days 00:30:00,0 days 00:15:00,0 days 01:05:00,0 days 15:30:00,0 days 18:35:00,14,few trips
+148,8,100275,91737,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:11:00,0 days 00:13:00,0 days 15:00:00,0 days 19:00:00,49,high
+149,9,100289,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:28:00,0 days 00:31:00,0 days 15:30:00,0 days 17:30:00,5,few trips
+150,902,102765,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:28:00,0 days 00:36:00,0 days 15:25:00,0 days 18:55:00,18,few trips
+151,903,100292,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,18,few trips
+152,906,102593,91737,weekday,0 days 00:25:00,0 days 00:21:00,0 days 00:19:00,0 days 00:44:00,0 days 15:00:00,0 days 18:48:00,20,medium
+153,907,102561,91737,weekday,0 days 01:01:00,0 days 01:00:00,0 days 01:00:00,0 days 01:04:00,0 days 15:45:00,0 days 16:50:00,5,low
+154,914,100297,91737,weekday,0 days 00:31:00,0 days 00:32:00,0 days 00:10:00,0 days 00:34:00,0 days 15:03:00,0 days 16:35:00,6,low
+155,915,102557,91737,weekday,0 days 00:41:00,0 days 00:35:00,0 days 00:24:00,0 days 01:03:00,0 days 15:14:00,0 days 18:43:00,12,low
+156,917,100300,91737,weekday,0 days 00:39:00,0 days 00:40:00,0 days 00:25:00,0 days 00:50:00,0 days 15:19:00,0 days 18:40:00,14,low
+157,930,100496,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 00:30:00,0 days 15:00:00,0 days 19:00:00,19,few trips
+158,931,102558,91737,weekday,0 days 00:30:00,0 days 00:30:00,0 days 00:27:00,0 days 00:31:00,0 days 15:18:00,0 days 18:27:00,16,few trips
+159,973,100336,91737,weekday,0 days 00:40:00,0 days 00:40:00,0 days 00:40:00,0 days 00:45:00,0 days 15:00:00,0 days 18:45:00,12,low
+160,975,100337,91737,weekday,0 days 01:08:00,0 days 01:00:00,0 days 01:00:00,0 days 01:30:00,0 days 15:00:00,0 days 18:58:00,8,low
+161,A Line,100512,91737,weekday,0 days 00:10:00,0 days 00:10:00,0 days 00:08:00,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,56,high
+162,B Line,102548,91737,weekday,0 days 00:11:00,0 days 00:10:00,0 days 00:06:00,0 days 00:17:00,0 days 15:00:00,0 days 18:53:00,52,high
+163,C Line,102576,91737,weekday,0 days 00:10:00,0 days 00:10:00,0 days 00:08:00,0 days 00:12:00,0 days 15:00:00,0 days 19:00:00,60,high
+164,D Line,102581,91737,weekday,0 days 00:08:00,0 days 00:08:00,0 days 00:05:00,0 days 00:15:00,0 days 15:03:00,0 days 18:51:00,66,rapid
+165,Duvall-Monroe Shuttle,102698,91737,weekday,0 days 01:08:00,0 days 01:08:00,0 days 01:08:00,0 days 01:08:00,0 days 16:42:00,0 days 18:58:00,5,low
+166,E Line,102615,91737,weekday,0 days 00:07:00,0 days 00:08:00,0 days 00:04:00,0 days 00:12:00,0 days 15:04:00,0 days 19:00:00,80,rapid
+167,Easy Loop,7994,63424.171903,weekday,0 days 00:39:00,0 days 00:45:00,0 days 00:12:00,0 days 00:45:00,0 days 15:00:00,0 days 15:45:00,2,low
+168,F Line,102619,91737,weekday,0 days 00:12:00,0 days 00:10:00,0 days 00:09:00,0 days 00:16:00,0 days 15:09:00,0 days 18:58:00,48,high
+169,First Hill Streetcar,102638,89863,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:12:00,0 days 00:15:00,0 days 15:10:00,0 days 18:58:00,43,high
+170,G Line,102745,91737,weekday,0 days 00:06:00,0 days 00:06:00,0 days 00:06:00,0 days 00:15:00,0 days 15:00:00,0 days 18:57:00,45,rapid
+171,H Line,102736,91737,weekday,0 days 00:09:00,0 days 00:10:00,0 days 00:05:00,0 days 00:14:00,0 days 15:00:00,0 days 18:56:00,60,high
+172,N Line,SNDR_EV,SNDR_2026-04-15_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:40:00,0 days 00:45:00,0 days 00:30:00,0 days 00:45:00,0 days 15:44:30,0 days 17:44:30,20,low
+173,N Line,SNDR_EV,SNDR_2026-11-30_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:40:00,0 days 00:45:00,0 days 00:30:00,0 days 00:45:00,0 days 15:44:30,0 days 17:44:30,20,low
+174,N Line,SNDR_EV,SNDR_2026-12-24_20260916_Sounder_ReducedHoliday_Weekday,weekday,0 days 01:15:00,0 days 01:15:00,0 days 01:15:00,0 days 01:15:00,0 days 15:44:30,0 days 17:44:30,20,low
+175,N Line,SNDR_EV,SNDR_2026-12-28_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:40:00,0 days 00:45:00,0 days 00:30:00,0 days 00:45:00,0 days 15:44:30,0 days 17:44:30,20,low
+176,N Line,SNDR_EV,SNDR_2026-12-31_20260916_Sounder_ReducedHoliday_Weekday,weekday,0 days 01:15:00,0 days 01:15:00,0 days 01:15:00,0 days 01:15:00,0 days 15:44:30,0 days 17:44:30,20,low
+177,N Line,SNDR_EV,SNDR_2027-01-04_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:40:00,0 days 00:45:00,0 days 00:30:00,0 days 00:45:00,0 days 15:44:30,0 days 17:44:30,20,low
+178,S Line,SNDR_TL,SNDR_2026-04-15_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:29:00,0 days 00:24:00,0 days 00:20:00,0 days 01:43:00,0 days 15:14:30,0 days 18:29:30,60,medium
+179,S Line,SNDR_TL,SNDR_2026-11-30_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:29:00,0 days 00:24:00,0 days 00:20:00,0 days 01:43:00,0 days 15:14:30,0 days 18:29:30,60,medium
+180,S Line,SNDR_TL,SNDR_2026-12-24_20260916_Sounder_ReducedHoliday_Weekday,weekday,0 days 00:56:00,0 days 01:05:00,0 days 00:40:00,0 days 01:10:00,0 days 15:14:30,0 days 18:29:30,60,low
+181,S Line,SNDR_TL,SNDR_2026-12-28_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:29:00,0 days 00:24:00,0 days 00:20:00,0 days 01:43:00,0 days 15:14:30,0 days 18:29:30,60,medium
+182,S Line,SNDR_TL,SNDR_2026-12-31_20260916_Sounder_ReducedHoliday_Weekday,weekday,0 days 00:56:00,0 days 01:05:00,0 days 00:40:00,0 days 01:10:00,0 days 15:14:30,0 days 18:29:30,60,low
+183,S Line,SNDR_TL,SNDR_2027-01-04_Apr15_Sounder_Spring2026_Weekday,weekday,0 days 00:29:00,0 days 00:24:00,0 days 00:20:00,0 days 01:43:00,0 days 15:14:30,0 days 18:29:30,60,medium
+184,South Lake Union Streetcar,100340,89863,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:10:00,0 days 00:15:00,0 days 15:02:00,0 days 18:58:00,42,high
+185,T Line,TLINE,TLINE_2026-08-31_TLink_Weekday_forGTFS_09162023_12mins,weekday,0 days 00:12:00,0 days 00:12:00,0 days 00:12:00,0 days 00:12:00,0 days 15:07:30,0 days 18:59:30,44,high
+186,Valley Shuttle,102699,91737,weekday,0 days 01:08:00,0 days 01:08:00,0 days 01:08:00,0 days 01:08:00,0 days 15:16:00,0 days 18:40:00,9,low
