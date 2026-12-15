@@ -71,7 +71,7 @@ c2.metric("Every 15 min or better", int((view["headway_min"] <= 15).sum()))
 c3.metric("On the map", int(view["on_map"].sum()))
 
 # ---------- map ----------
-m = folium.Map(location=[47.55, -122.25], zoom_start=10, tiles="CartoDB positron",
+m = folium.Map(location=[47.55, -122.25], zoom_start=10, tiles="OpenStreetMap",
                control_scale=True)
 
 # draw least frequent first so frequent routes sit on top
